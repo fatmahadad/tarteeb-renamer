@@ -1,0 +1,11 @@
+{
+  "name": "tarteeb-renamer",
+  "version": "1.0.0",
+  "description": "A desktop tool that renames a pile of files into one ordered series, with a preview first.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
