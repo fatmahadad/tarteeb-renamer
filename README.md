@@ -1,5 +1,7 @@
 # Tarteeb — ترتيب
 
+![tarteeb-renamer screenshot](screenshot.png)
+
 A desktop tool that renames a pile of files into one ordered series, showing the whole plan before touching anything.
 
 - **Tech:** HTML, CSS, JavaScript, Electron
